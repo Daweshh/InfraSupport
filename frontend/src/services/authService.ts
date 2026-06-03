@@ -9,7 +9,7 @@ import { LoginResponse } from '../types'
 
 export const authService = {
   async login(email: string, password: string) {
-    const { data } = await apiClient.post<LoginResponse>('/api/auth/login', { email, password })
+    const { data } = await apiClient.post<LoginResponse>('/auth/login', { email, password })
     return data
   },
 }
